@@ -1,0 +1,33 @@
+:root { --brand: #0b6b3a; --bg: #f3f6f4; --text: #1d2a22; --danger: #b3261e; --warn: #8a5a00; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.5; }
+.app { max-width: 640px; margin: 0 auto; padding: 1rem; }
+header { text-align: center; padding: 1rem 0; }
+h1 { margin: 0; font-size: 1.6rem; color: var(--brand); }
+h2 { font-size: 1.1rem; margin: 0 0 .75rem; }
+header p { margin: .25rem 0 0; color: #566; }
+.panel, .card { background: #fff; border: 1px solid #dde5e0; border-radius: 12px; padding: 1rem; margin: 0 0 1rem; box-shadow: 0 1px 3px rgba(0,0,0,.05); }
+legend { font-weight: 600; padding: 0 .4rem; }
+label { display: block; font-weight: 600; margin-bottom: .3rem; }
+.hint { font-weight: 400; color: #778; font-size: .85rem; margin-left: .4rem; }
+input[type=number], select { width: 100%; padding: .7rem; font-size: 1rem; border: 1px solid #b8c4bd; border-radius: 8px; background: #fff; }
+input:focus, select:focus, button:focus-visible { outline: 3px solid #7fcfa0; outline-offset: 1px; }
+.invalid { border-color: var(--danger) !important; }
+.grid { display: grid; gap: .75rem; grid-template-columns: 1fr; }
+.radios { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.radios label { display: flex; align-items: center; gap: .4rem; font-weight: 500; margin: 0; }
+.radios input { width: 1.2rem; height: 1.2rem; }
+.error { color: var(--danger); margin: .4rem 0 0; font-size: .9rem; }
+.warning { background: #fff4d6; color: var(--warn); border-radius: 8px; padding: .6rem .8rem; margin: .75rem 0 0; font-weight: 600; }
+.actions { display: flex; gap: .75rem; margin-bottom: 1rem; }
+button { flex: 1; padding: .85rem; font-size: 1rem; font-weight: 600; border-radius: 8px; cursor: pointer; border: 2px solid var(--brand); }
+.primary { background: var(--brand); color: #fff; }
+.secondary { background: #fff; color: var(--brand); }
+dl { margin: 0; }
+dl div { display: flex; justify-content: space-between; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid #eef2ef; }
+dt { color: #455; } dd { margin: 0; font-weight: 600; white-space: nowrap; }
+.total { border-bottom: 0; font-size: 1.2rem; color: var(--brand); }
+.total dt { color: var(--brand); font-weight: 700; }
+.disclaimer { font-size: .85rem; color: #566; text-align: center; padding: .5rem; }
+[hidden] { display: none !important; }
+@media (min-width: 560px) { .grid { grid-template-columns: 1fr 1fr; } .app { padding: 2rem 1rem; } }
